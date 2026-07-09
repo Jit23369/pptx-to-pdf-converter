@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+uploads/
+outputs/
+temp/
+.DS_Store
+*.log
+.idea/
+.vscode/
+build/
+dist/
